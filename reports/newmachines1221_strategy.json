@@ -1,0 +1,268 @@
+[
+  {
+    "machine": "スマスロ バジリスク～甲賀忍法帖～Ⅳ",
+    "category": "天井",
+    "title": "天井はBT間1,200G・設定変更後は800Gへ短縮",
+    "summary": "通常時の天井はバジリスクタイム間1,200G消化で、到達するとBTに当選する。設定変更（リセット）後は800Gへ短縮される。到達時は次回の破幻ラインも300G以上短縮される恩恵が付くとされているので、天井を踏んだ後の継続打ちにも意味がある。",
+    "tenjyo_min": 1200,
+    "tenjyo_max": 1200,
+    "source_name": "スロベース（機種解析ページ・2026-12-18更新）",
+    "source_url": "https://slobase.jp/machines/basilisk4",
+    "notes": "導入初日のため解析値は暫定。実戦値での確認が必要。"
+  },
+  {
+    "machine": "スマスロ バジリスク～甲賀忍法帖～Ⅳ",
+    "category": "天井",
+    "title": "破幻ラインは1,100G（設定変更後700G）",
+    "summary": "G数天井とは別に「破幻ライン」という第二の区切りがあり、通常時1,100G、設定変更後は700Gでここに到達する。到達後は破幻チャレンジの抽選が高確率状態になり、突入時点でBTがほぼ確定する強いCZにつながる。実質的にはこちらが本命の到達点と見てよい。",
+    "tenjyo_min": 1100,
+    "tenjyo_max": 1100,
+    "source_name": "パチンコ・パチスロ.com（2026-12-13記事）",
+    "source_url": "https://pachinkopachisro.com/archives/60039621.html",
+    "notes": "スロベースの「破幻ライン1,100G／設定変更後700G」と数値が一致。"
+  },
+  {
+    "machine": "スマスロ バジリスク～甲賀忍法帖～Ⅳ",
+    "category": "狙い目",
+    "title": "ゲーム数狙いの目安は等価650G～・5.6枚交換800G～",
+    "summary": "解析サイトが出している天井狙いボーダーは、通常時で等価交換なら650G以上、5.6枚交換なら800G以上。設定変更後と判別できる状況なら等価250G以上・5.6枚400G以上まで下げられる。純増が区間によって1.1枚まで落ちるため、同じ1,200G天井の機種より期待値の伸びは鈍いと考えておく。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "スロベース（機種解析ページ）",
+    "source_url": "https://slobase.jp/machines/basilisk4",
+    "notes": "導入前に算出された暫定ボーダー。実戦値が出たら再確認する。"
+  },
+  {
+    "machine": "スマスロ バジリスク～甲賀忍法帖～Ⅳ",
+    "category": "その他",
+    "title": "AT純増は1.1枚～5.3枚の3段階で変動する",
+    "summary": "バジリスクタイムは前半「胎動の刻」と後半「争忍の刻」の2パート構成。胎動の刻は残り差枚数によって純増が5.3枚（残31枚以上）・3.5枚（残30～11枚）・1.1枚（残10枚以下）と変化し、争忍の刻は約1.1枚/G・平均26G。つまり同じAT中でも出玉速度がまったく違うので、持ちメダルの減り方で状態を読む必要がある。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "スロベース／パチンコ・パチスロ.com（両サイトで数値一致）",
+    "source_url": "https://slobase.jp/machines/basilisk4",
+    "notes": null
+  },
+  {
+    "machine": "スマスロ バジリスク～甲賀忍法帖～Ⅳ",
+    "category": "その他",
+    "title": "上位AT「真バジリスクタイム」は期待3,000枚OVER",
+    "summary": "純増5.3枚/G固定の上位AT。期待獲得枚数は3,000枚を超えるとされ、この機種の出玉の本線。突入契機はロングフリーズ由来のプレミアムビッグボーナス、エンディング後CZ「真眼の極」の成功時の一部、死合勝利時の一部など。特化ゾーン「真瞳術チャンス」はBTストック期待数が約4.5個。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "スロベース／パチンコ・パチスロ.com",
+    "source_url": "https://pachinkopachisro.com/archives/60039621.html",
+    "notes": "真BT自体の継続率は未公表。"
+  },
+  {
+    "machine": "スマスロ バジリスク～甲賀忍法帖～Ⅳ",
+    "category": "ゾーン",
+    "title": "CZは開眼チャレンジ（成功率約41%）と破幻チャレンジの2種",
+    "summary": "通常時のメインCZ「開眼チャレンジ」は10G+αで成功率約41%、成功でBT当選。巻物・強ベルからの当選はCZ期待度が高い。破幻ライン到達後に入る「破幻チャレンジ」は突入時点でBTが濃厚で、成功するとBTストック追加や継続率50%以上のループストック、絆高確などが得られる上位版。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "スロベース（機種解析ページ）",
+    "source_url": "https://slobase.jp/machines/basilisk4",
+    "notes": null
+  },
+  {
+    "machine": "スマスロ バジリスク～甲賀忍法帖～Ⅳ",
+    "category": "設定示唆",
+    "title": "BT終了時のユニバプレートで設定を示唆",
+    "summary": "バジリスクタイム終了時に出現することがあるユニバプレートが現時点で最も明快な設定示唆。銅=設定2以上、銀=設定3以上、金=設定4以上、花火柄=設定5以上、虹=設定6濃厚とされる。BT終了画面の枠色（白・青・金）やCZ失敗後のボイスにも示唆があるが、内容は導入初日時点では調査中。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "スロベース（機種解析ページ）",
+    "source_url": "https://slobase.jp/machines/basilisk4",
+    "notes": "プレート以外の示唆は未解析。初日は確定系だけを拾う運用が無難。"
+  },
+  {
+    "machine": "スマスロ バジリスク～甲賀忍法帖～Ⅳ",
+    "category": "設定示唆",
+    "title": "設定1～6のAT初当たりと出玉率／偶数設定がCZ・AT確率で優遇",
+    "summary": "AT初当たりは設定1=1/334.7(97.8%)、2=1/299.4(98.7%)、3=1/329.4(101.4%)、4=1/264.6(106.0%)、5=1/274.1(109.8%)、6=1/251.7(114.2%)。偶数設定のほうがCZ・AT確率で優遇される並びになっており、設定3が設定2より重いという逆転がある点に注意。解析サイトはAT確率が概ね1/275を切っていれば高設定の目安としている。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "スロベース／パチンコ・パチスロ.com（両サイトで数値一致）",
+    "source_url": "https://slobase.jp/machines/basilisk4",
+    "notes": "出玉率の並びは単調増加だが、AT確率は偶数優遇で上下する。"
+  },
+
+  {
+    "machine": "スマスロ 魔女と野獣",
+    "category": "天井",
+    "title": "天井はCZ間600G+αとST間999Gの二段構え",
+    "summary": "この機種の天井は二系統。CZに当たらないまま600G+α回せばCZが確定し、STに入らないまま999G回せばST（＝AT相当）が確定する。リセット後はそれぞれ400G+α・666Gへ短縮される。CZ天井のほうが先に来るので、600G手前はCZ当選、999G手前はST直行という読み分けになる。",
+    "tenjyo_min": 600,
+    "tenjyo_max": 999,
+    "source_name": "パチマガスロマガFREE（2026-12-15最終更新）",
+    "source_url": "https://pachimaga.com/free/mach/maker-s/orange/l_majotoyaju.php",
+    "notes": "リセット時は内部天井Gに加算抽選があり、液晶表示で最大63G程度上振れする可能性あり。"
+  },
+  {
+    "machine": "スマスロ 魔女と野獣",
+    "category": "ゾーン",
+    "title": "CZ天井はモード管理で100G～600Gに振り分けられる",
+    "summary": "CZまでのゲーム数はモードA=600G+α、モードB=400G+α、モードC=250G+α、モードD=100G+αの4段階で管理されている。モード抽選はCZ終了後・ST終了後の1G目で行われ、レア小役が絡むと上位モードが期待できる。つまり100G・250G・400Gがそれぞれ小さなゾーンとして機能するので、やめどきは前回当たりからのG数で判断する。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "パチマガスロマガFREE",
+    "source_url": "https://pachimaga.com/free/mach/maker-s/orange/l_majotoyaju.php",
+    "notes": null
+  },
+  {
+    "machine": "スマスロ 魔女と野獣",
+    "category": "その他",
+    "title": "BONUS純増約9枚/Gを7GのSTで引き伸ばすゲーム性",
+    "summary": "純増約9枚/GのBONUSを、7G間のST「Witch and the Beast」（継続率約70%）で何セット引き戻せるかを競う構成。上位ST「BEAST MODE」は継続率が約80%に上がる。BONUSの獲得枚数は150～3,000枚（上位STなら300～3,000枚）と幅が広く、純増が速いぶん1セットの価値が大きい。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "グリーンべると（2026-10-16公開）／パチマガスロマガFREE",
+    "source_url": "https://web-greenbelt.jp/post-119373/",
+    "notes": null
+  },
+  {
+    "machine": "スマスロ 魔女と野獣",
+    "category": "ゾーン",
+    "title": "CZはRESONANCE CHANCE（約53%）と上位・永遠なる魔女（約70%）",
+    "summary": "通常時のCZはレア役由来のリールロック（発生率約1/120）とゲーム数から抽選される。通常CZ「RESONANCE CHANCE」は10G+αで期待度約53%、上位CZ「永遠なる魔女」は10Gで期待度約70%。CZ期待度が5割を超えているので、CZに入った時点でかなり勝負になる部類。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "パチマガスロマガFREE／グリーンべると",
+    "source_url": "https://pachimaga.com/free/mach/maker-s/orange/l_majotoyaju.php",
+    "notes": "リールロックは3段階で、CZ期待度50%→87.5%→ロングフリーズと上がる。"
+  },
+  {
+    "machine": "スマスロ 魔女と野獣",
+    "category": "設定示唆",
+    "title": "設定は2～6の5段階・ST初当たり1/383.2～1/353.3",
+    "summary": "設定1が存在しない5段階設定。ST（AT相当）初当たりは設定2=1/383.2(97.9%)、3=1/381.6(99.1%)、4=1/372.2(104.1%)、5=1/360.7(109.2%)、6=1/353.3(113.7%)。CZ確率は1/229.2～1/197.1。注意したいのは設定6でも初当たりが1/353と重いこと。機械割は高いが1回あたりの投資が嵩むタイプなので、短時間勝負には向かない。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "パチマガスロマガFREE／パチンコ・パチスロ.com／グリーンべると（3サイト一致）",
+    "source_url": "https://pachimaga.com/free/mach/maker-s/orange/l_majotoyaju.php",
+    "notes": "設定4で104.1%と、設定4以上が明確なプラス域。"
+  },
+  {
+    "machine": "スマスロ 魔女と野獣",
+    "category": "設定示唆",
+    "title": "ST終了画面とリザルトの藤丸コインが主な判別要素",
+    "summary": "ST終了画面のキャラで段階示唆があり、ハルベル＆オーエント=設定3以上、ヘルガ=設定4以上、ギド（本体）=設定5・6、アンジェラ=設定6濃厚。リザルト画面の藤丸コインは銀=設定3以上、金=設定4以上、DANGER=設定5以上、虹=設定6濃厚。ギド＆アシャフやファノーラ＆ヨハンは強弱の高設定示唆止まり。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "パチマガスロマガFREE",
+    "source_url": "https://pachimaga.com/free/mach/maker-s/orange/l_majotoyaju.php",
+    "notes": "他2サイトは設定示唆が「調査中」。パチマガのみの情報なので裏取りが要る。"
+  },
+  {
+    "machine": "スマスロ 魔女と野獣",
+    "category": "設定示唆",
+    "title": "獲得枚数表示とENDING中のPUSH発光色でも示唆",
+    "summary": "BONUS終了画面のキャラ（ヘルガ=設定3以上、ハルベル=設定4以上、アンジェラ=設定5・6濃厚）に加え、獲得枚数表示の333枚=設定3以上、456枚=設定4以上、810枚/1129枚=設定5・6濃厚という分かりやすいゾロ目示唆がある。ENDING中のPUSH発光色は黄=設定3以上、緑=設定4以上、赤・紫=設定5以上、虹=設定6濃厚。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "パチマガスロマガFREE",
+    "source_url": "https://pachimaga.com/free/mach/maker-s/orange/l_majotoyaju.php",
+    "notes": null
+  },
+  {
+    "machine": "スマスロ 魔女と野獣",
+    "category": "その他",
+    "title": "SPECIAL BEAST BONUSは赤7ナビで200枚以上",
+    "summary": "BONUS中のSPECIAL BEAST BONUSは15枚ベル（またはレア小役4回成立）で払い出し枚数が決まる仕組み。青7ナビなら50枚以上、赤7ナビなら200～500枚が確定し、ループして上乗せされる。公式の演出例では3,600枚まで伸びるケースが示されている。BONUS3回ごとに出やすいチャレンジBONUS（青7・250枚・成功期待度約50%）も覚えておく。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "パチンコ・パチスロ.com／グリーンべると",
+    "source_url": "https://pachinkopachisro.com/archives/slot/l-majo-to-yaju/",
+    "notes": "コイン持ちは50枚あたり約29.9G。"
+  },
+
+  {
+    "machine": "Lブルーリフレクション帝",
+    "category": "天井",
+    "title": "天井はCZ間300G+α・設定変更後は200G+α",
+    "summary": "液晶ゲーム数でCZ間300G+αが天井で、到達するとCZ「クラック警戒モード」に当選する。設定変更後は200G+αへ短縮。他機種に比べて天井が非常に浅いかわりに、到達して当たるのはATではなくCZ（AT期待度約40%）なので、天井＝出玉確定ではない点を取り違えないこと。",
+    "tenjyo_min": 300,
+    "tenjyo_max": 300,
+    "source_name": "パチマガスロマガFREE／ちょんぼりすた（数値一致）",
+    "source_url": "https://pachimaga.com/free/mach/maker-s/olympia/l_bluereflection.php",
+    "notes": null
+  },
+  {
+    "machine": "Lブルーリフレクション帝",
+    "category": "天井",
+    "title": "CZスルー回数天井は最大6回",
+    "summary": "G数天井とは別にCZスルー回数の救済があり、CZでAT非当選が6回続くと7回目のCZがAT濃厚になる。CZ自体のAT期待度が約40%しかないため、実戦ではこのスルー天井のほうが拾える場面が多くなるはず。ホールでは「CZ回数」をカウントしておく価値がある。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "パチマガスロマガFREE／ちょんぼりすた",
+    "source_url": "https://pachimaga.com/free/mach/maker-s/olympia/l_bluereflection.php",
+    "notes": "設定変更後のスルー短縮は媒体で食い違い（パチマガ=5回目に短縮／ちょんぼりすた=4回スルーで5回目AT濃厚）。初日時点では未確定。"
+  },
+  {
+    "machine": "Lブルーリフレクション帝",
+    "category": "ゾーン",
+    "title": "CZ「クラック警戒モード」は15G・AT期待度約40%",
+    "summary": "メインCZは15G継続でAT期待度約40%、突入率は全設定共通の1/177.1。CZ中のAT当選率は成立役で明確に差があり、ハズレなど「その他」が0.4%、リプレイ12.5%、スイカ25.0%、チャンス目は当選濃厚。スイカとチャンス目を引けるかがすべてなので、CZ中の打ち方は取りこぼし厳禁。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "パチマガスロマガFREE／ちょんぼりすた（数値一致）",
+    "source_url": "https://pachimaga.com/free/mach/maker-s/olympia/l_bluereflection.php",
+    "notes": null
+  },
+  {
+    "machine": "Lブルーリフレクション帝",
+    "category": "ゾーン",
+    "title": "上位CZ「ラスボス撃破チャレンジ」2回成功で上位ATへ",
+    "summary": "上位CZ「ラスボス撃破チャレンジ」は32Gで成功率約60%。設定1での突入率は1/5300.3とかなり重い。結果振り分けは失敗40.0%・1回成功35.0%・2回成功25.0%で、2回成功を引くと上位AT「ブルーリフレクション帝」に突入する。ここが2,700枚以上の大量出玉ルート。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "パチマガスロマガFREE／ちょんぼりすた（数値一致）",
+    "source_url": "https://chonborista.com/slot/orinpia-slot/270496/",
+    "notes": "設定2～6の突入率は調査中。"
+  },
+  {
+    "machine": "Lブルーリフレクション帝",
+    "category": "その他",
+    "title": "ATは純増約4.0枚/G・平均約600枚、上位ATは約7.5枚/G",
+    "summary": "メインAT「ブルーリフレクション」は純増約4.0枚/Gで初回40G+αスタート、AT終了までの平均獲得は設定1で約600.3枚。上位AT「ブルーリフレクション帝」は純増約7.5枚/Gで100Gスタート、期待2,700枚以上。中間の上乗せ契機として「屍神法則」（1,600枚以上）もある。通常ATだけで終わると600枚前後で収まる設計。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "パチマガスロマガFREE／ちょんぼりすた",
+    "source_url": "https://pachimaga.com/free/mach/maker-s/olympia/l_bluereflection.php",
+    "notes": "コイン持ちは50枚あたり約25.3G（46枚貸し約23.3G）と悪め。浅い天井とのバランスに注意。"
+  },
+  {
+    "machine": "Lブルーリフレクション帝",
+    "category": "設定示唆",
+    "title": "設定1～6の初当たりと機械割（CZ+AT 1/162.6～1/150.1）",
+    "summary": "CZ+AT合算の初当たりは設定1=1/162.6(97.8%)、2=1/161.0(98.8%)、3=1/158.1(100.8%)、4=1/154.8(103.5%)、5=1/152.0(106.4%)、6=1/150.1(110.6%)。AT当選単体では1/363.8～1/280.3と設定差が大きい。合算の設定差はごく小さいので、初当たり回数での判別はほぼ効かず、AT当選率のほうを見るべき。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "パチマガスロマガFREE／ちょんぼりすた（数値一致）",
+    "source_url": "https://pachimaga.com/free/mach/maker-s/olympia/l_bluereflection.php",
+    "notes": "機械割は両サイトの独自調査値。slot-heroは公式資料に機械割の記載がないとしている。"
+  },
+  {
+    "machine": "Lブルーリフレクション帝",
+    "category": "設定示唆",
+    "title": "AT終了画面のアイコンが最も使える判別要素",
+    "summary": "AT終了画面に出るアイコンが段階示唆になっており、「可」=設定2以上、「吉」=設定3以上、「良」=設定4以上、「優」=設定5以上、「極」=設定6濃厚。愛央の衣装は制服=期待度UP（弱）、水着=期待度UP（強）。フリスペ!メッセージは紫文字が設定2～4以上、金文字が設定5以上濃厚で、「奇」「偶」を含む文言で奇遇示唆も入る。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "ちょんぼりすた／パチマガスロマガFREE",
+    "source_url": "https://chonborista.com/slot/orinpia-slot/270496/",
+    "notes": null
+  },
+  {
+    "machine": "Lブルーリフレクション帝",
+    "category": "設定示唆",
+    "title": "AT駆け抜け時の天国書き換え率に大きな設定差",
+    "summary": "ATを駆け抜けたときの天国モード書き換え率が設定1=19.8%、2=22.6%、3=30.8%、4=34.1%、5=47.6%、6=48.5%と約2.5倍の差。AT引き戻し期待度も設定1の11.3%から設定6の22.8%まで倍近く開く。つまり「駆け抜けたのに引き戻す」挙動が続く台は高設定を疑ってよい。通常リプレイからのAT直撃（設定1=1/29393.1、設定6=1/8003.8）も強い示唆。",
+    "tenjyo_min": null,
+    "tenjyo_max": null,
+    "source_name": "パチマガスロマガFREE／ちょんぼりすた（数値一致）",
+    "source_url": "https://pachimaga.com/free/mach/maker-s/olympia/l_bluereflection.php",
+    "notes": "引き戻し挙動は体感しやすい設定差。導入初期の狙い目になりうる。"
+  }
+]
