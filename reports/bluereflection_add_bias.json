@@ -1,0 +1,35 @@
+[
+  {
+    "machine": "Lブルーリフレクション帝",
+    "category": "内部モード示唆",
+    "treatment": "優遇",
+    "target_setting": "5-6",
+    "summary": "AT駆け抜け後の天国モード書き換え率が設定1の約19.8%に対し設定5・6は約47〜48%と解析されており、高設定ほど連チャン起点が作られやすい。実戦上も高設定域ではAT後の早い当たりが目立つという声があり、朝から追う台では「駆け抜けたのに再度浅く当たる」挙動が続くかどうかが内部モードの偏りを見る材料になるとされる。サンプルが少ない導入初期の見立てである点に注意。",
+    "confidence": "中",
+    "source_type": "まとめサイト",
+    "source_name": "パチマガスロマガFREE",
+    "source_url": "https://pachimaga.com/free/mach/maker-s/olympia/l_bluereflection.php"
+  },
+  {
+    "machine": "Lブルーリフレクション帝",
+    "category": "AT当選率偏り",
+    "treatment": "優遇",
+    "target_setting": "6",
+    "summary": "CZ+AT合算初当たりは設定1の1/162.6から設定6の1/150.1までしか離れておらず、初当たりの軽さだけで設定6を見抜くのは難しいという指摘が出ている。そのぶん設定6の優位はCZ中のAT当選と天国移行の積み重ねで出るとの考察があり、CZ回数に対するAT当選比率のほうが体感差が出やすいとされる。解析値ベースの推測で、実戦サンプルによる裏付けはまだ乏しい。",
+    "confidence": "低",
+    "source_type": "まとめサイト",
+    "source_name": "ちょんぼりすた パチスロ解析",
+    "source_url": "https://chonborista.com/slot/orinpia-slot/270496/"
+  },
+  {
+    "machine": "Lブルーリフレクション帝",
+    "category": "演出頻度偏り",
+    "treatment": "優遇",
+    "target_setting": "2-6",
+    "summary": "通常時の「フリスペ!メッセージ」は文字色で段階示唆があるとされ、紫文字が設定2以上、金文字が設定5以上相当の示唆という情報がある。AT終了画面のアイコン示唆(可/吉/良/優/極)より出現機会が多いぶん、短時間実戦では色の出方の偏りが判別の補助になる。ただし各色の出現率そのものは公表されておらず、濃厚表現もサイト側の推察にとどまる。",
+    "confidence": "低",
+    "source_type": "まとめサイト",
+    "source_name": "なな徹",
+    "source_url": "https://nana-press.com/kaiseki/machine/1265/41858/"
+  }
+]

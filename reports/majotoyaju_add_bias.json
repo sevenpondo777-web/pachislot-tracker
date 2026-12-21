@@ -1,0 +1,35 @@
+[
+  {
+    "machine": "スマスロ 魔女と野獣",
+    "category": "AT当選率偏り",
+    "treatment": "優遇",
+    "target_setting": "4-6",
+    "summary": "設定差はST初当たりよりCZ確率に大きく付いているという見立てが複数サイトで共通しており、高設定ほどCZに触れる回数自体が増える前提で考察されている。実戦では「STは重いのにCZだけはやたら回ってくる」台が高設定寄りの挙動とされるが、CZ成功期待度(メイン約53%・上位約70%)は設定共通との扱いなので、CZ回数に対するST当選比率が良すぎる台は単に引きが強いだけの可能性もある。解析値からの推測で実戦サンプルの裏付けは乏しい。",
+    "confidence": "中",
+    "source_type": "まとめサイト",
+    "source_name": "ちょんぼりすた パチスロ解析",
+    "source_url": "https://chonborista.com/slot/fuji-slot/270333/"
+  },
+  {
+    "machine": "スマスロ 魔女と野獣",
+    "category": "演出頻度偏り",
+    "treatment": "優遇",
+    "target_setting": "3-6",
+    "summary": "ST終了画面のキャラ示唆はハルベル&オーエントが設定3以上、ヘルガが設定4以上、ギド(本体)が設定5以上、アンジェラが設定6濃厚とされる。純増約9枚/GでSTが短いぶん終了画面を見る機会が多く、短時間でも示唆キャラの出方に偏りが出やすいのが特徴。ただし各キャラの出現率は公表されておらず「濃厚」表現もサイト側の推察なので、1回の出現で決め打ちするのは避けたい。",
+    "confidence": "中",
+    "source_type": "まとめサイト",
+    "source_name": "スロパチQuest",
+    "source_url": "https://www.slopachi-quest.com/article/majotoyajuu-settei/"
+  },
+  {
+    "machine": "スマスロ 魔女と野獣",
+    "category": "内部モード示唆",
+    "treatment": "不明",
+    "target_setting": "全設定",
+    "summary": "CZ天井は100G～600Gのモード管理だが、設定変更時に内部ゲーム数の加算抽選が入るため、朝一台は表示ゲーム数と内部カウンターがずれる。この加算幅や設定ごとのモード振り分けは公表されておらず、リセット判別要素も調査中のまま。結果として朝一のリセット狙いは現状では根拠が薄く、ゾーン狙いもキリ番からずれて前兆が入る前提で構える必要があるという指摘が出ている。未検証情報。",
+    "confidence": "低",
+    "source_type": "まとめサイト",
+    "source_name": "スロパチQuest",
+    "source_url": "https://www.slopachi-quest.com/article/majotoyajuu-tenjou/"
+  }
+]
